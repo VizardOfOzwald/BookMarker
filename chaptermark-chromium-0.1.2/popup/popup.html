@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>ChapterMark</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <div class="brand">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span class="brand-name">ChapterMark</span>
+      </div>
+      <span class="tag">local chapter memory</span>
+    </header>
+
+    <section class="site" aria-label="Current site controls">
+      <div class="site-line">
+        <span id="siteHost" class="site-host">&hellip;</span>
+        <span id="siteStatus" class="pill">&hellip;</span>
+      </div>
+      <div class="site-actions">
+        <button id="btnTrack" class="btn primary hidden">Track this site</button>
+        <button id="btnPause" class="btn hidden">Pause</button>
+        <button id="btnTeach" class="btn hidden">Teach this page</button>
+      </div>
+    </section>
+
+    <input
+      id="search"
+      class="search"
+      type="search"
+      placeholder="Search series&hellip;"
+      aria-label="Search series"
+    />
+
+    <div id="list" class="list" role="list"></div>
+
+    <div id="empty" class="empty hidden">
+      Nothing tracked yet.<br />
+      Open a manga or novel chapter to begin.
+    </div>
+
+    <footer class="foot" id="stats">&hellip;</footer>
+
+    <script src="./popup.js"></script>
+  </body>
+</html>
